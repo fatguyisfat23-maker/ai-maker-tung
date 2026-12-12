@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+build/
+out/
+*.o
+*.a
+*.dll
+*.geode
+__pycache__/

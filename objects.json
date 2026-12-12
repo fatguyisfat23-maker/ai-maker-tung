@@ -1,0 +1,916 @@
+{
+  "name": "Geometry Dash \u2014 documented object ID reference",
+  "source_urls": [
+    "https://a-zalt.github.io/gdknowledge/resources/object_ids.html",
+    "https://grokipedia.com/page/Geometry_Dash_object_IDs"
+  ],
+  "source_credit": "Library of Geometria (community-maintained); ID table credited to Cvolton",
+  "note": "RobTop does not publish an official ID -> name table. Names, categories, and mappings below are taken verbatim from the community sources above. IDs are assigned by the game engine and are NOT freely placeable or fungible.",
+  "max_documented_id": 4539,
+  "version_history": [
+    {
+      "version": "1.00",
+      "last_visible_id": 41,
+      "last_id": 44,
+      "notes": "ID 41 is the long chain; ID 43 was the old BG Effect OFF trigger (removed in 2.0); ID 44 is the practice mode checkpoint"
+    },
+    {
+      "version": "1.02",
+      "last_visible_id": 41,
+      "last_id": 46,
+      "notes": "ID 46 is the blue mirror portal (hidden)"
+    },
+    {
+      "version": "1.1",
+      "last_visible_id": 46,
+      "last_id": 46,
+      "notes": ""
+    },
+    {
+      "version": "1.11",
+      "last_visible_id": 46,
+      "last_id": 47,
+      "notes": "ID 47 is the ball portal (hidden)"
+    },
+    {
+      "version": "1.2",
+      "last_visible_id": 47,
+      "last_id": 47,
+      "notes": ""
+    },
+    {
+      "version": "Lite 1.30",
+      "last_visible_id": 66,
+      "last_id": 66,
+      "notes": ""
+    },
+    {
+      "version": "1.3",
+      "last_visible_id": 84,
+      "last_id": 84,
+      "notes": ""
+    },
+    {
+      "version": "1.4",
+      "last_visible_id": 104,
+      "last_id": 105,
+      "notes": "ID 104 is the Line color trigger; ID 105 was the Obj color trigger (removed in 2.0)"
+    },
+    {
+      "version": "1.51",
+      "last_visible_id": 141,
+      "last_id": 141,
+      "notes": "141 is the pink orb"
+    },
+    {
+      "version": "1.6",
+      "last_visible_id": 199,
+      "last_id": 199,
+      "notes": ""
+    },
+    {
+      "version": "1.7",
+      "last_visible_id": 285,
+      "last_id": 285,
+      "notes": ""
+    },
+    {
+      "version": "1.80",
+      "last_visible_id": 505,
+      "last_id": 505,
+      "notes": ""
+    },
+    {
+      "version": "1.93",
+      "last_visible_id": 744,
+      "last_id": 744,
+      "notes": ""
+    },
+    {
+      "version": "2.00",
+      "last_visible_id": 1329,
+      "last_id": 1329,
+      "notes": "1329 is the user coin"
+    },
+    {
+      "version": "2.11",
+      "last_visible_id": 1911,
+      "last_id": 1911,
+      "notes": ""
+    },
+    {
+      "version": "2.2-2017",
+      "last_visible_id": 1932,
+      "last_id": 1932,
+      "notes": "1932 is the Player Control trigger"
+    },
+    {
+      "version": "2.2-2019",
+      "last_visible_id": 2863,
+      "last_id": 2863,
+      "notes": ""
+    },
+    {
+      "version": "2.2-2022",
+      "last_visible_id": 3024,
+      "last_id": 3024,
+      "notes": ""
+    },
+    {
+      "version": "2.2",
+      "last_visible_id": 4539,
+      "last_id": 4539,
+      "notes": "4539 is the 2.2 floppy disc collectible"
+    }
+  ],
+  "skipped_ids": {
+    "1.0": [
+      14,
+      38
+    ],
+    "1.4": [
+      100,
+      102
+    ],
+    "1.5": [
+      108,
+      109
+    ],
+    "1.6": [
+      189
+    ],
+    "1.7": [
+      214,
+      262,
+      276
+    ],
+    "1.8": [
+      288,
+      290,
+      292,
+      293,
+      298,
+      300,
+      302,
+      303,
+      304,
+      306,
+      308,
+      310,
+      312,
+      313,
+      314,
+      316,
+      318,
+      319,
+      320,
+      322,
+      330,
+      332,
+      334,
+      335,
+      336,
+      338,
+      340,
+      341,
+      342,
+      344,
+      346,
+      347,
+      348,
+      350,
+      352,
+      354,
+      356,
+      357,
+      359,
+      360,
+      361,
+      362,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      400,
+      401,
+      402,
+      403,
+      404,
+      415,
+      416,
+      417,
+      418,
+      445
+    ],
+    "2.0": [
+      746,
+      748,
+      750,
+      751,
+      760,
+      761,
+      776,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840,
+      849,
+      851,
+      852,
+      858,
+      860,
+      864,
+      865,
+      866,
+      875,
+      876,
+      879,
+      892,
+      897,
+      898,
+      912,
+      913,
+      922,
+      962,
+      963,
+      978,
+      979,
+      993,
+      994,
+      995,
+      996,
+      1008,
+      1023,
+      1072,
+      1073,
+      1074,
+      1119,
+      1121,
+      1128,
+      1129,
+      1130,
+      1131,
+      1211,
+      1212,
+      1213,
+      1214,
+      1215,
+      1216,
+      1217,
+      1218,
+      1219,
+      1321,
+      1323,
+      1324
+    ],
+    "2.1": [
+      1335,
+      1336,
+      1337,
+      1396,
+      1397,
+      1398,
+      1399,
+      1400,
+      1401,
+      1402,
+      1403,
+      1404,
+      1405,
+      1406,
+      1407,
+      1408,
+      1409,
+      1410,
+      1411,
+      1412,
+      1413,
+      1414,
+      1415,
+      1416,
+      1417,
+      1418,
+      1419,
+      1420,
+      1421,
+      1422,
+      1423,
+      1424,
+      1425,
+      1426,
+      1427,
+      1428,
+      1429,
+      1430,
+      1465,
+      1466,
+      1467,
+      1468,
+      1469,
+      1470,
+      1474,
+      1475,
+      1476,
+      1477,
+      1478,
+      1479,
+      1480,
+      1481,
+      1482,
+      1483,
+      1484,
+      1485,
+      1486,
+      1487,
+      1488,
+      1489,
+      1490,
+      1491,
+      1492,
+      1493,
+      1494,
+      1495,
+      1497,
+      1498,
+      1499,
+      1500,
+      1501,
+      1502,
+      1503,
+      1504,
+      1505,
+      1506,
+      1508,
+      1509,
+      1541,
+      1542,
+      1543,
+      1544,
+      1545,
+      1546,
+      1547,
+      1548,
+      1549,
+      1550,
+      1551,
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577,
+      1578,
+      1579,
+      1580,
+      1581,
+      1822
+    ],
+    "2.2-2017": [
+      1918,
+      1929,
+      1930
+    ],
+    "2.2-2019": [
+      2056,
+      2057,
+      2058,
+      2059,
+      2060,
+      2061,
+      2705,
+      2706,
+      2707,
+      2774,
+      2775
+    ],
+    "2.2-2022": [
+      2906,
+      2908,
+      2918,
+      3003
+    ],
+    "2.2": [
+      3025,
+      3026,
+      3028,
+      3098,
+      3099,
+      3100,
+      3616,
+      3644,
+      3663,
+      3664,
+      3665,
+      3666,
+      3667,
+      3668,
+      3669,
+      3670,
+      3671,
+      3672,
+      3673,
+      3674,
+      3675,
+      3676,
+      3677,
+      3678,
+      3679,
+      3680,
+      3681,
+      3682,
+      3683,
+      3684,
+      3685,
+      3686,
+      3687,
+      3688,
+      3689,
+      3690,
+      3691,
+      3692,
+      3693,
+      3694,
+      3695,
+      3696,
+      3697,
+      3698,
+      3699,
+      4400
+    ]
+  },
+  "black_object_mappings": {
+    "note": "2.1 added colorable versions of black saws/spikes/slabs/fake spikes; the old black objects were unlisted rather than recolored. Old -> new:",
+    "redirects": [
+      [
+        9,
+        1715
+      ],
+      [
+        40,
+        1903
+      ],
+      [
+        61,
+        1719
+      ],
+      [
+        88,
+        1705
+      ],
+      [
+        89,
+        1706
+      ],
+      [
+        98,
+        1707
+      ],
+      [
+        191,
+        1889
+      ],
+      [
+        195,
+        1910
+      ],
+      [
+        196,
+        1911
+      ],
+      [
+        198,
+        1890
+      ],
+      [
+        199,
+        1891
+      ],
+      [
+        243,
+        1720
+      ],
+      [
+        244,
+        1721
+      ],
+      [
+        363,
+        1717
+      ],
+      [
+        364,
+        1718
+      ],
+      [
+        365,
+        1716
+      ],
+      [
+        366,
+        1723
+      ],
+      [
+        367,
+        1724
+      ],
+      [
+        368,
+        1722
+      ],
+      [
+        369,
+        1904
+      ],
+      [
+        370,
+        1905
+      ],
+      [
+        393,
+        1892
+      ],
+      [
+        397,
+        1708
+      ],
+      [
+        398,
+        1709
+      ],
+      [
+        399,
+        1710
+      ],
+      [
+        421,
+        1725
+      ],
+      [
+        422,
+        1726
+      ],
+      [
+        446,
+        1728
+      ],
+      [
+        447,
+        1729
+      ],
+      [
+        667,
+        1730
+      ],
+      [
+        675,
+        1734
+      ],
+      [
+        676,
+        1735
+      ],
+      [
+        677,
+        1736
+      ],
+      [
+        720,
+        1731
+      ],
+      [
+        768,
+        1727
+      ],
+      [
+        989,
+        1732
+      ],
+      [
+        991,
+        1733
+      ]
+    ]
+  },
+  "slope_mappings": {
+    "note": "2.1 unlisted most slopes with outlines; the new objects differ only by a slightly longer outline. Old -> new:",
+    "redirects": [
+      [
+        289,
+        1743
+      ],
+      [
+        291,
+        1744
+      ],
+      [
+        299,
+        1745
+      ],
+      [
+        301,
+        1746
+      ],
+      [
+        309,
+        1747
+      ],
+      [
+        311,
+        1748
+      ],
+      [
+        315,
+        1749
+      ],
+      [
+        317,
+        1750
+      ],
+      [
+        665,
+        1338
+      ],
+      [
+        666,
+        1339
+      ]
+    ],
+    "unlisted_slopes": [
+      321,
+      323,
+      331,
+      333,
+      337,
+      339,
+      343,
+      345,
+      353,
+      355,
+      483,
+      484,
+      492,
+      493,
+      651,
+      652,
+      709,
+      710,
+      711,
+      712,
+      726,
+      727,
+      728,
+      729,
+      886,
+      887
+    ],
+    "relisted_slopes": [
+      349,
+      351
+    ],
+    "relisted_slope_note": "349 and 351 were unlisted and then re-listed in 2.2 (SubZero 2022 leak); they are 2 of the 3 objects that have ever been unlisted and then relisted again."
+  },
+  "old_color_triggers": {
+    "note": "1.0-2.0 color triggers merged into the color trigger added in 2.0; in 2.2 their sprites were removed and changed to the Color trigger sprite.",
+    "redirects": [
+      {
+        "id": 29,
+        "color": "BG (1000)",
+        "redirect": null
+      },
+      {
+        "id": 30,
+        "color": "Ground (1001)",
+        "redirect": null
+      },
+      {
+        "id": 104,
+        "color": "Line (1002)",
+        "redirect": 915
+      },
+      {
+        "id": 105,
+        "color": "Obj (1004)",
+        "redirect": null
+      },
+      {
+        "id": 221,
+        "color": "Col-1 (1)",
+        "redirect": 899
+      },
+      {
+        "id": 717,
+        "color": "Col-2 (2)",
+        "redirect": 899
+      },
+      {
+        "id": 718,
+        "color": "Col-3 (3)",
+        "redirect": 899
+      },
+      {
+        "id": 743,
+        "color": "Col-4 (4)",
+        "redirect": 899
+      },
+      {
+        "id": 744,
+        "color": "3DL (1003)",
+        "redirect": null
+      },
+      {
+        "id": 900,
+        "color": "Grnd 2 (1009)",
+        "redirect": null
+      },
+      {
+        "id": 915,
+        "color": "Line (1002)",
+        "redirect": null
+      }
+    ]
+  },
+  "block_outline_mappings": {
+    "note": "In 2.0, object IDs 160-169, 193 and 737 with outlines were unlisted; the outlined-off versions were listed instead (the 160-169 + 193 group starts at 1140, while the 247-254 group in 2.1 starts at 1820, but 1822 does not exist). Specific 1:1 redirects documented in the source:",
+    "redirects": [
+      [
+        164,
+        1142
+      ],
+      [
+        193,
+        1148
+      ],
+      [
+        251,
+        1825
+      ],
+      [
+        737,
+        1149
+      ]
+    ]
+  },
+  "known_ids": {
+    "34": {
+      "name": "Start pos with hitbox",
+      "notes": "Known since 2.0; before 2.0 it was the Level End trigger (no function)"
+    },
+    "37": {
+      "name": "Pulsing dot (rod top)",
+      "notes": "Exists but cannot be placed in the level by itself (on top of the 1.0 rods)"
+    },
+    "42": {
+      "name": "BG Effect ON trigger",
+      "notes": "Effectually no-op; removed in 2.0"
+    },
+    "43": {
+      "name": "BG Effect OFF trigger",
+      "notes": "Removed in 2.0"
+    },
+    "44": {
+      "name": "Practice Mode checkpoint",
+      "notes": "Cannot be placed in the level by itself"
+    },
+    "55": {
+      "name": "Transition trigger (crazed)",
+      "notes": "Other well-known secret; solid/tangible prior to 2.2, relisted in 2.2 with normal trigger properties"
+    },
+    "112": {
+      "name": "UFO portal back texture (space object)",
+      "notes": "Same back texture as the UFO portal (ID 111); removed in 2.0"
+    },
+    "134": {
+      "name": "Diamond rod",
+      "notes": "Hidden 1.50-1.51, listed since 1.6"
+    },
+    "142": {
+      "name": "Secret coin",
+      "notes": "Hidden in 1.6; could be placed via level data with unique property 11; hardcoded removal since 1.7; absent in editor since 2.0"
+    },
+    "193": {
+      "name": "Block with outline",
+      "notes": "Unlisted in 2.0; replaced by outlined-off version (ID 1140+)"
+    },
+    "371": {
+      "name": "Slope / corner block",
+      "notes": "Added 1.8, listed in 2.1; worked perfectly"
+    },
+    "374": {
+      "name": "Slope / corner block",
+      "notes": "Added 1.8, listed in 2.1"
+    },
+    "406": {
+      "name": "Grass decoration",
+      "notes": "Added 1.8, unlisted until 2.0"
+    },
+    "408": {
+      "name": "Grass decoration",
+      "notes": "Added 1.8, unlisted until 2.0"
+    },
+    "414": {
+      "name": "Grass decoration",
+      "notes": "Added 2.0"
+    },
+    "461": {
+      "name": "Bush",
+      "notes": "Added 1.8; bushes 461-466 identical sprites to 123-128 but default color channel 1 instead of player color; unlisted in 1.9"
+    },
+    "466": {
+      "name": "Bush",
+      "notes": "Added 1.8; identical sprites to 123-128 with channel-1 color; unlisted in 1.9"
+    },
+    "725": {
+      "name": "Larger dot",
+      "notes": "Added 1.9, hidden since 1.9; larger version of the dot in 1764; uses different texture (insides of 453-457)"
+    },
+    "747": {
+      "name": "Teleport portal",
+      "notes": "ID 749 is the orange teleport portal part of this portal; cannot be placed in the level"
+    },
+    "749": {
+      "name": "Teleport portal piece",
+      "notes": "Orange teleport portal: used as part of ID 747, cannot be saved as a custom object"
+    },
+    "1931": {
+      "name": "Old End trigger",
+      "notes": "Old 2.2 end trigger used in SubZero 2.2 beta; spawns the end wall instead of pulling the player into itself; still present in 2.2"
+    },
+    "1940": {
+      "name": "Hand piece",
+      "notes": "Present in the 2019 beta of 2.2; sprite gjHand2_xx_001.png"
+    },
+    "1963": {
+      "name": "Hand piece",
+      "notes": "Present in the 2019 beta of 2.2; removed in the 2022 beta"
+    },
+    "1964": {
+      "name": "Block piece",
+      "notes": "Present in 2019 beta; hidden upon 2.2 release; redirect target for 1964-2011; sprite blockPiece_001_001.png"
+    },
+    "2011": {
+      "name": "Block piece",
+      "notes": "Redirected to 1964 (2019 beta 2.2); removed in 2022 beta"
+    },
+    "2013": {
+      "name": "Player Hide trigger",
+      "notes": "2019 beta 2.2; same sprite as the player Hide/Show trigger; removed in 2022 beta"
+    },
+    "2014": {
+      "name": "Player Show trigger",
+      "notes": "2019 beta 2.2; removed in 2022 beta"
+    },
+    "2017": {
+      "name": "Player Hide trigger",
+      "notes": "2019 beta 2.2; removed in 2022 beta"
+    },
+    "2018": {
+      "name": "Player Show trigger",
+      "notes": "2019 beta 2.2; removed in 2022 beta"
+    }
+  },
+  "skipped_ids_count": 333
+}

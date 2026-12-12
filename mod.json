@@ -1,0 +1,24 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "local.object-ids-editor",
+  "name": "Object IDs Editor",
+  "version": "v1.0.0",
+  "developer": "local",
+  "description": "Ships the full documented Geometry Dash object ID table (1-4539) as an auto-generated package resource, plus a main-menu button that opens a summary dialog.",
+  "resources": {
+    "files": [
+      "resources/objects-full.json"
+    ]
+  },
+  "tags": [
+    "editor",
+    "reference",
+    "information"
+  ]
+}
