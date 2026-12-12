@@ -15,12 +15,13 @@ Shows a main-menu button that opens an info dialog with the reference summary.
   freely placeable or fungible.
 - It does **not** modify the game's gameplay, the editor's object list, or any
   runtime behavior. It is a reference/information mod.
-- The `.geode` binary itself is **not built in the environment that generated this
-  project** (see README.md for the build story and what was verified).
+- The `.geode` binary was **built in this environment** (see README.md for the build story).
+  It was not runtime-tested inside the game (no game install here); the menu hook is a standard
+  Geode `Modify<MenuLayer>` pattern that only compiles against the SDK.
 
 ## How to use the table
 
-- `resources/objects.json` inside the package is the reference file — bots, editors, and tooling can parse it.
+- `resources/objects-full.json` inside the package is the reference file — bots, editors, and tooling can parse it.
 - `about.md` (this file) is the in-game description.
 - `changelog.md` lists the release history.
 

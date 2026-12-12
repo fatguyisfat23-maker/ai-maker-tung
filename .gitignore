@@ -8,3 +8,5 @@ out/
 *.dll
 *.geode
 __pycache__/
+build*/
+.geode_cache

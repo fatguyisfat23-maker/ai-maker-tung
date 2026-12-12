@@ -9,7 +9,7 @@ package as `resources/objects.json`, plus a main-menu button that opens a summar
 | --- | --- |
 | `objects.json` | The documented ID table (also copied into `resources/`): version history, skipped IDs, black-object/slope/color-trigger/block-outline redirects, known-ID notes |
 | `CMakeLists.txt` | Geode project skeleton (official template) |
-| `mod.json` | Mod manifest: id `local.object-ids-editor`, version `v1.0.0`, geode `v6.1.0`, GD `2.2091` |
+| `mod.json` | Mod manifest: id `local.object-ids-editor`, version `v1.0.0`, geode `6.1.0`, GD `2.2091` |
 | `src/main.cpp` | Menu hook + info dialog button |
 | `about.md` / `changelog.md` | In-game description |
 | `logo.png` | Mod icon |
@@ -17,21 +17,33 @@ package as `resources/objects.json`, plus a main-menu button that opens a summar
 ## What was verified in this environment
 
 - `objects.json` is valid JSON; `mod.json` parses; the manifest/id/version match the project.
-- The CLI installed the Geode SDK (v6.1.0, `~/.local/geode-sdk-src`), xwin + Windows SDK cross-toolchain.
+- The data pipeline (`tools/build_object_index.py` / `tools/build_objects_lookup.py`) runs and regenerates
+  `resources/objects-full.json` (903/4539 documented) and `objects-lookup.html`.
+- **The `.geode` was built from source** (see build story below).
 - `mod.json`/`CMakeLists.txt`/`src/main.cpp` mirror the official `template-mods` (`minimal`) project.
 
-## What was NOT verified here (build story)
+## Build story
 
-No C++ compiler (clang 19+) is available in this sandbox and no GD installation exists, so the
-`.geode` binary was not produced and the game-side hook was not runtime-tested. That is the one
-remaining step, and it is on the user's machine with the full game + Geode:
+The mod was built in a Linux sandbox (no GD install) with the officially supported Geode Windows
+cross-compile path:
+
+1. `geode sdk install` + `geode sdk install-linux` — cross-toolchain (xwin, Windows SDK, clang-msvc-sdk).
+2. LLVM toolchain (clang/lld/llvm-mt) extracted locally (the CLI checks for it in `PATH`).
+3. Official prebuilt loader binaries from the Geode v6.1.0 stable release
+   (`geode-v6.1.0-win.zip` → `bin/6.1.0/`) — this is what `geode sdk install-binaries` does.
+4. `geode build` → `.geode` packaged into `build-win/local.object-ids-editor.geode`
+   (PE32+ Windows DLL + resources/objects-full.json + metadata).
+
+Notes on the toolchain bits used (all local, inside `~/.local`, none of it checked into git):
+- LLVM 19 binaries extracted from Debian packages into `~/.local/llvm-19/` (no root required).
+- The toolchain file passes `SPLAT_DIR`/`HOST_ARCH`/`LLVM_PATH` via env; PATH and LD_LIBRARY_PATH were set accordingly.
+
+The mod was NOT runtime-tested inside the game (no GD install in the sandbox). On your machine:
 
 1. Install clang + lld (Linux: your package manager; Windows: `scoop install llvm ninja`).
-2. `geode new` / `geode build`, or manually:
-   - `export GEODE_SDK=~/path-to-geode-sdk-src` (set by `geode sdk install`)
-   - `cmake -B build && cmake --build build --config RelWithDebInfo`
-3. Install the result: drop the `.geode` into your Geometry Dash install's
-   `geode/mods/` folder (or use `geode package new` from the project folder).
+2. `geode build` (or the manual `cmake -B build` + `cmake --build build --config RelWithDebInfo` flow).
+3. Install the result: drop the `.geode` into your Geometry Dash install's `geode/mods/` folder
+   (or use `geode package new` from the project folder).
 4. In the game, hold `Shift` on launch if the mod crashes — hold it until the game is loaded.
 
 Note: this project ships a **reference mod**. It does not modify gameplay, the editor, or any
